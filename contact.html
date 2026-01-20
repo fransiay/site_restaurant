@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact</title>
+  <link rel="stylesheet" href="contact.css">
+  <script src="projet.js"></script>
+</head>
+<body>
+
+  <header>
+    <h1>Contact</h1>
+    <p>Une question ? Écris-nous ci-dessous !</p>
+  </header>
+  <ul class="navbar">
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="expert.html">Expert</a></li>
+    <li><a href="indexx.html">Témoignage</a></li>
+    <li><a href="contact.html">contact</a></li>
+    <a href="reservation.html" class="bnt-reserve" >Reservation</a>
+  </ul>
+
+  <main>
+    <form action="contact.php" method="POST">
+      <label for="nom">Nom *</label>
+      <input type="text" id="nom" name="nom" required>
+
+      <label for="email">Email *</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">Message *</label>
+      <textarea id="message" name="message" rows="6" required></textarea>
+
+      <button type="submit">Envoyer</button>
+    </form>
+  </main>
+
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <h3><span>R</span>esto</h3>
+      <p>Restaurant moderne avec des saveurs du monde. Service de qualité et plats frais tous les jours.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Liens utiles</h4>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="expert.html">Expert</a></li>
+        <li><a href="indexx.html">Témoignages</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p> 123 Rue de la Cuisine, Paris</p>
+      <p> 01 23 45 67 89</p>
+      <p> contact@resto.com</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Resto. Tous droits réservés.</p>
+  </div>
+</footer>
+
+</body>
+</html>
